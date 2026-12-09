@@ -24,6 +24,9 @@
 ============================== */
 // Add -# to muliple the padding size from the default (e.g. padding-2 is 60 because 30x2 = 60)
 
+.padding-half {
+    padding: rem-calc(15px);
+}
 .padding {
     padding: rem-calc(30px);
 }
@@ -164,18 +167,30 @@
 }
 
 /* ==============================
+    Misc Classes
+============================== */
+
+.pipe-left {
+    border-left: 1px solid #e0e5e6;
+}
+
+.pipe-right {
+    border-right: 1px solid #e0e5e6;
+}
+
+/* ==============================
     Interactive jump animation
 ============================== */
 
 //Apply %jump-base to base element
 %jump-base {
-    transition: .3s ease-in-out;
+    transition: 0.3s ease-in-out;
     box-shadow: $shadow;
 }
 
 //Apply jump-hover to :hover state
 %jump-hover {
-    transform: translateY(-.3rem);
+    transform: translateY(-0.3rem);
     box-shadow: $shadow-hover;
 }
 
@@ -204,8 +219,8 @@
         column-count: 3;
     }
 
-    div.multi-column-list-2 ul>li,
-    .multi-column-list-3 ul>li {
+    div.multi-column-list-2 ul > li,
+    .multi-column-list-3 ul > li {
         break-inside: avoid;
     }
 }
@@ -217,7 +232,7 @@
         stroke-width: 40;
         stroke-dasharray: 325 325;
         stroke-dashoffset: 325;
-        animation: brush .5s linear forwards;
+        animation: brush 0.5s linear forwards;
     }
 
     @keyframes brush {
@@ -242,7 +257,6 @@
         fill: $dark-orange;
     }
 }
-
 
 /*.color .cell.divider-right {
     width: 1px;
